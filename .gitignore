@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+
+# Data directories
+data/
+celeba/
+*.zip
+*.tar.gz
+*.7z
+
+# Generated images (optional - uncomment if you don't want to track generated images)
+# celeba_samples/
+# celeba_vae_samples/
+
+# Models (optional - uncomment if you don't want to track model files)
+# models/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Logs
+*.log
+logs/
+wandb/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Assignment submissions (zip files)
+*_Yi_Zhen.zip
+Assignment*.zip
+*.zip
+
